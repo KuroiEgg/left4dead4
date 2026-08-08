@@ -1,0 +1,13 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/left_behind/zoey_chubby/teenangst/bikini"
+	"$bumpmap" "models/left_behind/zoey_chubby/teenangst/bikini_n"
+	"$nocull" "1"
+
+
+	"$phong" 			"1"
+	"$phongexponent" 		"5"
+	"$phongboost"		"2.5"
+	"$phongfresnelranges"	"[.05 .1 .2]"
+
+}

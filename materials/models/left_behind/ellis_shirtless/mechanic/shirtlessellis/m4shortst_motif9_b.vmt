@@ -1,0 +1,21 @@
+//vertexlitgeneric
+//{
+patch
+{
+include "materials/models/survivors/survivors_it_shared.vmt"
+insert
+{
+$baseTexture "models/left_behind/ellis_shirtless/mechanic\shirtlessEllis\m4shortsT_motif9"
+$bumpmap "models/left_behind/ellis_shirtless/mechanic\shirtlessEllis\m4shortsT_motif9_B"
+$phong 1
+$phongboost "1.0"
+$phongexponent 2
+$phongtint "[.85 .85 1]"
+$halflambert 0
+$phongfresnelranges "[.3 .65 15]"
+$ambientocclusion 1
+
+
+$diffuseexp "1.5"
+}
+}
