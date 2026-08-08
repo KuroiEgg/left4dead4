@@ -1,7 +1,7 @@
 "VertexLitGeneric"
 {	
-	"$basetexture" 			"models\survivors\ninjamai\cheerleader\Body_clr"
-	"$bumpmap" 			"models\survivors\ninjamai\cheerleader\Body_Wet_nrm"
+	"$basetexture" 			"models/left_behind/zoey_cheerleader/ninjamai\cheerleader\Body_clr"
+	"$bumpmap" 			"models/left_behind/zoey_cheerleader/ninjamai\cheerleader\Body_Wet_nrm"
 	"$nocull" 				"1"
 	"$nodecal" 			"1"
 	"$model" 				"1"
@@ -25,10 +25,10 @@
 	"$rimlightboost" 			"2.3"
 	$rimmask				1
 
-	"$detail"				"models\survivors\ninjamai\cheerleader\Body_Detail"
+	"$detail"				"models/left_behind/zoey_cheerleader/ninjamai\cheerleader\Body_Detail"
 	"$detailscale" 			"40"
 	$detailblendfactor			1
 
-	"$lightwarptexture" 			"models\survivors\ninjamai\cheerleader\Body_warp"
+	"$lightwarptexture" 			"models/left_behind/zoey_cheerleader/ninjamai\cheerleader\Body_warp"
 	$ambientocclusion 			1
 }

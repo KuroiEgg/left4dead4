@@ -3,8 +3,8 @@ patch
 	include "materials/models/survivors/survivors_it_shared.vmt"
 	insert
 	{	
-	"$basetexture" 			"models\survivors\ninjamai\cheerleader\Body_clr"
-	"$bumpmap" 			"models\survivors\ninjamai\cheerleader\Body_nrm"
+	"$basetexture" 			"models/left_behind/zoey_cheerleader/ninjamai\cheerleader\Body_clr"
+	"$bumpmap" 			"models/left_behind/zoey_cheerleader/ninjamai\cheerleader\Body_nrm"
 
 	"$nodecal" 			"0"
 	"$model" 				"1"
@@ -24,7 +24,7 @@ patch
 	"$rimlightexponent" 			"1"
 	"$rimlightboost" 			"0.5"
 
-	"$lightwarptexture" 			"models\survivors\ninjamai\cheerleader\Body_warp"
+	"$lightwarptexture" 			"models/left_behind/zoey_cheerleader/ninjamai\cheerleader\Body_warp"
 	$ambientocclusion 			0.25
 
 

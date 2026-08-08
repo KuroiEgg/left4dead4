@@ -1,7 +1,7 @@
 "VertexLitGeneric"
 {
-	"$basetexture" "models\survivors\teenangst/FawnTop"
-	"$bumpmap" "models\survivors\teenangst/FawnTop_normal"
+	"$basetexture" "models/left_behind/zoey_cheerleader/teenangst/FawnTop"
+	"$bumpmap" "models/left_behind/zoey_cheerleader/teenangst/FawnTop_normal"
 	"$surfaceprop" "flesh"
 	"$halflambert" 1
         "$model" 1

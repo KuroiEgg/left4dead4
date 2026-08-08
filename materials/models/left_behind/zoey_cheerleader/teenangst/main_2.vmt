@@ -1,7 +1,7 @@
 "VertexlitGeneric"
 {
-	"$basetexture" "models\survivors\teenangst/bikini"
-	"$bumpmap" "models\survivors\teenangst/bikini_n"
+	"$basetexture" "models/left_behind/zoey_cheerleader/teenangst/bikini"
+	"$bumpmap" "models/left_behind/zoey_cheerleader/teenangst/bikini_n"
 	"$nocull" "1"
 
 

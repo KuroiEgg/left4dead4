@@ -1,7 +1,7 @@
 vertexlitgeneric
 {
-$baseTexture "models\survivors\teenangst\producer_body_color"
-$bumpmap "models\survivors\teenangst\producer_body_normal"
+$baseTexture "models/left_behind/zoey_cheerleader/teenangst\producer_body_color"
+$bumpmap "models/left_behind/zoey_cheerleader/teenangst\producer_body_normal"
 $phong 1
 $phongboost "2.5"
 $phongexponent 5

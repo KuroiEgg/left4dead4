@@ -1,7 +1,7 @@
 "VertexlitGeneric"
 {
-	"$basetexture" "models\survivors\teenangst/chrome"
-	"$bumpmap" "models\survivors\teenangst/chrome_n"
+	"$basetexture" "models/left_behind/zoey_cheerleader/teenangst/chrome"
+	"$bumpmap" "models/left_behind/zoey_cheerleader/teenangst/chrome_n"
 
 
 	"$phong" 			"1"
