@@ -1,0 +1,24 @@
+//VertexLitGeneric
+//LightmappedGeneric
+//{
+patch
+{
+include "materials/models/survivors/survivors_it_shared.vmt"
+insert
+{
+$basetexture "models\survivors\mechanic\mechanic_hair_color"
+$halflambert 0
+$translucent 1
+//$alpha 1
+//$alphatest 1
+//$additive
+//$nocull 1
+
+
+//$ambientocclusion 1
+
+//$softedges		1
+//$edgesoftnessstart	.5
+//$edgesoftnessend	.95
+}
+}
